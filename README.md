@@ -1,3 +1,5 @@
+In-house tool to manage a sparkle shader rendered based off peak brightness
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
